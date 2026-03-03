@@ -108,16 +108,28 @@
 ## 📁 项目结构
 
 minimind-batchsize-study/
+
+
 │
+
+
 ├── README.md
+
+
 ├── figure/
+
+
 │ └── comparison.png
+
+
 ├── logs/
-│ ├── batch32.txt
-│ └── batch4.txt
-│
-└── notes/
-└── experiment_analysis.md
+
+
+│ ├── batch32.txt  
+│ └── batch4.txt  
+│  
+└── notes/  
+└── experiment_analysis.md  
 
 
 ---
