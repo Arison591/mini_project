@@ -107,24 +107,14 @@
 
 ## 📁 项目结构
 
-minimind-batchsize-study/
 
 
-│
-
-
-├── README.md
-
-
-├── figure/
-
-
-│ └── comparison.png
-
-
-├── logs/
-
-
+minimind-batchsize-study/   
+│  
+├── README.md   
+├── figure/  
+│ └── comparison.png  
+├── logs/  
 │ ├── batch32.txt  
 │ └── batch4.txt  
 │  
