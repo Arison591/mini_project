@@ -1,0 +1,3 @@
+# 基于minimind源码的学习过程
+
+本仓库主要记录了本人在寒假期间学习transformer和LLM的一些过程，同时对minimind的源码进行学习，对batch_size的大小进行修改并且研究了其中的loss曲线和学习率以及batch的关系
